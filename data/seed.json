@@ -1,0 +1,1190 @@
+{
+  "meta": {
+    "calendar_types": [
+      "365",
+      "daily_except_holidays",
+      "sun_holiday_off"
+    ],
+    "weekday_note": "Monday=0 ... Sunday=6"
+  },
+  "pods": [
+    {
+      "id": "P1",
+      "name": "Pod Alpha",
+      "lead": "E01"
+    },
+    {
+      "id": "P2",
+      "name": "Pod Beta",
+      "lead": "E02"
+    },
+    {
+      "id": "P3",
+      "name": "Pod Gamma",
+      "lead": "E03"
+    },
+    {
+      "id": "P4",
+      "name": "Pod Delta",
+      "lead": "E04"
+    },
+    {
+      "id": "P5",
+      "name": "Pod Epsilon",
+      "lead": "E05"
+    }
+  ],
+  "employees": [
+    {
+      "id": "E01",
+      "name": "Aarav Sharma",
+      "pod": "P1",
+      "preferred_off": 1,
+      "skills": [
+        "CS",
+        "NDR",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E02",
+      "name": "Priya Patil",
+      "pod": "P2",
+      "preferred_off": 5,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E03",
+      "name": "Rohan Iyer",
+      "pod": "P3",
+      "preferred_off": 2,
+      "skills": [
+        "CS",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E04",
+      "name": "Sneha Khan",
+      "pod": "P4",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E05",
+      "name": "Karan Desai",
+      "pod": "P5",
+      "preferred_off": null,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E06",
+      "name": "Neha Nair",
+      "pod": "P1",
+      "preferred_off": 4,
+      "skills": [
+        "CS",
+        "ACC",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E07",
+      "name": "Vikram Gupta",
+      "pod": "P2",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E08",
+      "name": "Anjali Joshi",
+      "pod": "P3",
+      "preferred_off": 1,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E09",
+      "name": "Rahul Shaikh",
+      "pod": "P4",
+      "preferred_off": null,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E10",
+      "name": "Pooja Mehta",
+      "pod": "P5",
+      "preferred_off": 4,
+      "skills": [
+        "CS",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E11",
+      "name": "Amit Rao",
+      "pod": "P1",
+      "preferred_off": 6,
+      "skills": [
+        "CS",
+        "NDR",
+        "RET"
+      ]
+    },
+    {
+      "id": "E12",
+      "name": "Divya Kulkarni",
+      "pod": "P2",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E13",
+      "name": "Sanjay Sharma",
+      "pod": "P3",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E14",
+      "name": "Meera Patil",
+      "pod": "P4",
+      "preferred_off": 2,
+      "skills": [
+        "CS",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E15",
+      "name": "Nikhil Iyer",
+      "pod": "P5",
+      "preferred_off": 2,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E16",
+      "name": "Kavya Khan",
+      "pod": "P1",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E17",
+      "name": "Arjun Desai",
+      "pod": "P2",
+      "preferred_off": 6,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E18",
+      "name": "Isha Nair",
+      "pod": "P3",
+      "preferred_off": null,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E19",
+      "name": "Manish Gupta",
+      "pod": "P4",
+      "preferred_off": 4,
+      "skills": [
+        "CS",
+        "RET"
+      ]
+    },
+    {
+      "id": "E20",
+      "name": "Tanvi Joshi",
+      "pod": "P5",
+      "preferred_off": 2,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E21",
+      "name": "Yash Shaikh",
+      "pod": "P1",
+      "preferred_off": null,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E22",
+      "name": "Riya Mehta",
+      "pod": "P2",
+      "preferred_off": null,
+      "skills": [
+        "ACC"
+      ]
+    },
+    {
+      "id": "E23",
+      "name": "Deepak Rao",
+      "pod": "P3",
+      "preferred_off": 6,
+      "skills": [
+        "NDR"
+      ]
+    },
+    {
+      "id": "E24",
+      "name": "Shruti Kulkarni",
+      "pod": "P4",
+      "preferred_off": null,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E25",
+      "name": "Varun Sharma",
+      "pod": "P5",
+      "preferred_off": 2,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E26",
+      "name": "Nisha Patil",
+      "pod": "P1",
+      "preferred_off": null,
+      "skills": [
+        "NDR"
+      ]
+    },
+    {
+      "id": "E27",
+      "name": "Akash Iyer",
+      "pod": "P2",
+      "preferred_off": 6,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E28",
+      "name": "Swati Khan",
+      "pod": "P3",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E29",
+      "name": "Harsh Desai",
+      "pod": "P4",
+      "preferred_off": 4,
+      "skills": [
+        "CS"
+      ]
+    },
+    {
+      "id": "E30",
+      "name": "Komal Nair",
+      "pod": "P5",
+      "preferred_off": 5,
+      "skills": [
+        "RET",
+        "ACC"
+      ]
+    },
+    {
+      "id": "E31",
+      "name": "Siddharth Gupta",
+      "pod": "P1",
+      "preferred_off": 0,
+      "skills": [
+        "ACC"
+      ]
+    },
+    {
+      "id": "E32",
+      "name": "Payal Joshi",
+      "pod": "P2",
+      "preferred_off": 2,
+      "skills": [
+        "CS",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E33",
+      "name": "Mohit Shaikh",
+      "pod": "P3",
+      "preferred_off": 5,
+      "skills": [
+        "NDR"
+      ]
+    },
+    {
+      "id": "E34",
+      "name": "Ritu Mehta",
+      "pod": "P4",
+      "preferred_off": 4,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E35",
+      "name": "Tushar Rao",
+      "pod": "P5",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E36",
+      "name": "Aditi Kulkarni",
+      "pod": "P1",
+      "preferred_off": 0,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E37",
+      "name": "Nitin Sharma",
+      "pod": "P2",
+      "preferred_off": 4,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E38",
+      "name": "Sonal Patil",
+      "pod": "P3",
+      "preferred_off": 5,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    },
+    {
+      "id": "E39",
+      "name": "Jay Iyer",
+      "pod": "P4",
+      "preferred_off": null,
+      "skills": [
+        "CS",
+        "ACC",
+        "RET",
+        "NDR"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "id": "B01",
+      "name": "Veda Naturals"
+    },
+    {
+      "id": "B02",
+      "name": "UrbanNest"
+    },
+    {
+      "id": "B03",
+      "name": "Bloom & Co"
+    },
+    {
+      "id": "B04",
+      "name": "TrailMate"
+    },
+    {
+      "id": "B05",
+      "name": "PureRoots"
+    },
+    {
+      "id": "B06",
+      "name": "Kiddo Kart"
+    },
+    {
+      "id": "B07",
+      "name": "Zenfit"
+    },
+    {
+      "id": "B08",
+      "name": "SilkSutra"
+    },
+    {
+      "id": "B09",
+      "name": "BrewBox"
+    },
+    {
+      "id": "B10",
+      "name": "PetPals"
+    },
+    {
+      "id": "B11",
+      "name": "GadgetGully"
+    },
+    {
+      "id": "B12",
+      "name": "Ayuraa"
+    },
+    {
+      "id": "B13",
+      "name": "Stitch & Story"
+    },
+    {
+      "id": "B14",
+      "name": "Nutrify"
+    },
+    {
+      "id": "B15",
+      "name": "Glowberry"
+    },
+    {
+      "id": "B16",
+      "name": "DesiDen"
+    },
+    {
+      "id": "B17",
+      "name": "FreshCrate"
+    },
+    {
+      "id": "B18",
+      "name": "LuxeLoom"
+    },
+    {
+      "id": "B19",
+      "name": "Spicery"
+    },
+    {
+      "id": "B20",
+      "name": "HomeHaven"
+    },
+    {
+      "id": "B21",
+      "name": "SnapGear"
+    },
+    {
+      "id": "B22",
+      "name": "Mintly"
+    },
+    {
+      "id": "B23",
+      "name": "Cuddle Cove"
+    },
+    {
+      "id": "B24",
+      "name": "Harvest Hub"
+    },
+    {
+      "id": "B25",
+      "name": "Wanderly"
+    }
+  ],
+  "processes": [
+    {
+      "id": "B01-CS",
+      "brand": "B01",
+      "name": "CS",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B01-NDR",
+      "brand": "B01",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B01-ACC",
+      "brand": "B01",
+      "name": "ACC",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B02-CS",
+      "brand": "B02",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B03-CS",
+      "brand": "B03",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B03-NDR",
+      "brand": "B03",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B04-CS",
+      "brand": "B04",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B04-NDR",
+      "brand": "B04",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B05-CS",
+      "brand": "B05",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B06-CS",
+      "brand": "B06",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B06-ACC",
+      "brand": "B06",
+      "name": "ACC",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B06-NDR",
+      "brand": "B06",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B07-CS",
+      "brand": "B07",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B07-RET",
+      "brand": "B07",
+      "name": "RET",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B07-NDR",
+      "brand": "B07",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B08-CS",
+      "brand": "B08",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B09-CS",
+      "brand": "B09",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B10-CS",
+      "brand": "B10",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B10-ACC",
+      "brand": "B10",
+      "name": "ACC",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B11-CS",
+      "brand": "B11",
+      "name": "CS",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B11-NDR",
+      "brand": "B11",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B11-RET",
+      "brand": "B11",
+      "name": "RET",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B12-CS",
+      "brand": "B12",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B12-ACC",
+      "brand": "B12",
+      "name": "ACC",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B13-CS",
+      "brand": "B13",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B13-NDR",
+      "brand": "B13",
+      "name": "NDR",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B14-CS",
+      "brand": "B14",
+      "name": "CS",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B14-RET",
+      "brand": "B14",
+      "name": "RET",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B14-NDR",
+      "brand": "B14",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B15-CS",
+      "brand": "B15",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B16-CS",
+      "brand": "B16",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B16-ACC",
+      "brand": "B16",
+      "name": "ACC",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B17-CS",
+      "brand": "B17",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B18-CS",
+      "brand": "B18",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B19-CS",
+      "brand": "B19",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B19-RET",
+      "brand": "B19",
+      "name": "RET",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B20-CS",
+      "brand": "B20",
+      "name": "CS",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B21-CS",
+      "brand": "B21",
+      "name": "CS",
+      "calendar": "365",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B21-ACC",
+      "brand": "B21",
+      "name": "ACC",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B21-NDR",
+      "brand": "B21",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B22-CS",
+      "brand": "B22",
+      "name": "CS",
+      "calendar": "365",
+      "min_staff": 2,
+      "weekday_min": {}
+    },
+    {
+      "id": "B22-NDR",
+      "brand": "B22",
+      "name": "NDR",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B23-CS",
+      "brand": "B23",
+      "name": "CS",
+      "calendar": "365",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B23-ACC",
+      "brand": "B23",
+      "name": "ACC",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B24-CS",
+      "brand": "B24",
+      "name": "CS",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B24-RET",
+      "brand": "B24",
+      "name": "RET",
+      "calendar": "365",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B24-ACC",
+      "brand": "B24",
+      "name": "ACC",
+      "calendar": "daily_except_holidays",
+      "min_staff": 1,
+      "weekday_min": {
+        "5": 2
+      }
+    },
+    {
+      "id": "B25-CS",
+      "brand": "B25",
+      "name": "CS",
+      "calendar": "365",
+      "min_staff": 1,
+      "weekday_min": {}
+    },
+    {
+      "id": "B25-NDR",
+      "brand": "B25",
+      "name": "NDR",
+      "calendar": "sun_holiday_off",
+      "min_staff": 1,
+      "weekday_min": {}
+    }
+  ],
+  "assignments": [
+    {
+      "employee": "E01",
+      "process": "B01-CS"
+    },
+    {
+      "employee": "E01",
+      "process": "B01-NDR"
+    },
+    {
+      "employee": "E01",
+      "process": "B01-ACC"
+    },
+    {
+      "employee": "E02",
+      "process": "B02-CS"
+    },
+    {
+      "employee": "E03",
+      "process": "B03-CS"
+    },
+    {
+      "employee": "E03",
+      "process": "B03-NDR"
+    },
+    {
+      "employee": "E04",
+      "process": "B04-CS"
+    },
+    {
+      "employee": "E04",
+      "process": "B04-NDR"
+    },
+    {
+      "employee": "E05",
+      "process": "B05-CS"
+    },
+    {
+      "employee": "E06",
+      "process": "B06-CS"
+    },
+    {
+      "employee": "E06",
+      "process": "B06-ACC"
+    },
+    {
+      "employee": "E06",
+      "process": "B06-NDR"
+    },
+    {
+      "employee": "E07",
+      "process": "B07-CS"
+    },
+    {
+      "employee": "E07",
+      "process": "B07-RET"
+    },
+    {
+      "employee": "E07",
+      "process": "B07-NDR"
+    },
+    {
+      "employee": "E08",
+      "process": "B08-CS"
+    },
+    {
+      "employee": "E09",
+      "process": "B09-CS"
+    },
+    {
+      "employee": "E10",
+      "process": "B10-CS"
+    },
+    {
+      "employee": "E10",
+      "process": "B10-ACC"
+    },
+    {
+      "employee": "E11",
+      "process": "B11-CS"
+    },
+    {
+      "employee": "E11",
+      "process": "B11-NDR"
+    },
+    {
+      "employee": "E11",
+      "process": "B11-RET"
+    },
+    {
+      "employee": "E12",
+      "process": "B12-CS"
+    },
+    {
+      "employee": "E12",
+      "process": "B12-ACC"
+    },
+    {
+      "employee": "E13",
+      "process": "B13-CS"
+    },
+    {
+      "employee": "E13",
+      "process": "B13-NDR"
+    },
+    {
+      "employee": "E14",
+      "process": "B14-CS"
+    },
+    {
+      "employee": "E14",
+      "process": "B14-RET"
+    },
+    {
+      "employee": "E14",
+      "process": "B14-NDR"
+    },
+    {
+      "employee": "E15",
+      "process": "B15-CS"
+    },
+    {
+      "employee": "E16",
+      "process": "B16-CS"
+    },
+    {
+      "employee": "E16",
+      "process": "B16-ACC"
+    },
+    {
+      "employee": "E17",
+      "process": "B17-CS"
+    },
+    {
+      "employee": "E18",
+      "process": "B18-CS"
+    },
+    {
+      "employee": "E19",
+      "process": "B19-CS"
+    },
+    {
+      "employee": "E19",
+      "process": "B19-RET"
+    },
+    {
+      "employee": "E20",
+      "process": "B20-CS"
+    },
+    {
+      "employee": "E21",
+      "process": "B21-CS"
+    },
+    {
+      "employee": "E22",
+      "process": "B21-ACC"
+    },
+    {
+      "employee": "E23",
+      "process": "B21-NDR"
+    },
+    {
+      "employee": "E24",
+      "process": "B22-CS"
+    },
+    {
+      "employee": "E25",
+      "process": "B22-CS"
+    },
+    {
+      "employee": "E26",
+      "process": "B22-NDR"
+    },
+    {
+      "employee": "E27",
+      "process": "B23-CS"
+    },
+    {
+      "employee": "E28",
+      "process": "B23-CS"
+    },
+    {
+      "employee": "E28",
+      "process": "B23-ACC"
+    },
+    {
+      "employee": "E29",
+      "process": "B24-CS"
+    },
+    {
+      "employee": "E30",
+      "process": "B24-RET"
+    },
+    {
+      "employee": "E30",
+      "process": "B24-ACC"
+    },
+    {
+      "employee": "E31",
+      "process": "B24-ACC"
+    },
+    {
+      "employee": "E32",
+      "process": "B25-CS"
+    },
+    {
+      "employee": "E32",
+      "process": "B25-NDR"
+    },
+    {
+      "employee": "E33",
+      "process": "B25-NDR"
+    }
+  ],
+  "holidays": [
+    {
+      "date": "2026-12-25",
+      "name": "Christmas"
+    },
+    {
+      "date": "2027-01-01",
+      "name": "New Year's Day"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "Makar Sankranti"
+    },
+    {
+      "date": "2027-01-26",
+      "name": "Republic Day"
+    }
+  ],
+  "leaves": [
+    {
+      "employee": "E24",
+      "date": "2027-01-18",
+      "type": "leave"
+    },
+    {
+      "employee": "E24",
+      "date": "2027-01-19",
+      "type": "leave"
+    },
+    {
+      "employee": "E28",
+      "date": "2027-01-06",
+      "type": "leave"
+    },
+    {
+      "employee": "E34",
+      "date": "2027-01-20",
+      "type": "leave"
+    },
+    {
+      "employee": "E34",
+      "date": "2027-01-21",
+      "type": "leave"
+    },
+    {
+      "employee": "E28",
+      "date": "2027-01-10",
+      "type": "comp_off"
+    }
+  ]
+}
